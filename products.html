@@ -400,6 +400,20 @@
                                         </label>
                                     </div>
                                 </details>
+                                <details class="cat-subgroup">
+                                    <summary>
+                                        <label class="cat-summary-label" onclick="event.stopPropagation()">
+                                            <input type="checkbox" data-cat-level="subheading" data-cat-path="clothing/underwear" onchange="handleCategoryCheckbox(this)">
+                                            <span>Underwear</span>
+                                        </label>
+                                    </summary>
+                                    <div class="filter-options cat-items">
+                                        <label class="filter-checkbox cat-item">
+                                            <input type="checkbox" data-cat-level="item" data-cat-path="clothing/underwear/robes" onchange="handleCategoryCheckbox(this)">
+                                            <span>Robes</span>
+                                        </label>
+                                    </div>
+                                </details>
                                 <label class="filter-checkbox cat-item">
                                     <input type="checkbox" data-cat-level="item" data-cat-path="clothing/dresses" onchange="handleCategoryCheckbox(this)">
                                     <span>Dresses</span>
